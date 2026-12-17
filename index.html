@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>متین — توسعه‌دهنده</title>
+<meta name="description" content="خانه آنلاین متین؛ توسعه‌دهنده و سازنده ابزارهای وب.">
+<style>
+:root{color-scheme:dark;--bg:#0a0e14;--card:#111826;--line:#22304a;--text:#eef2f8;--muted:#9fb0c7;--accent:#5eead4;--accent2:#818cf8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#17324a 0,transparent 60%),radial-gradient(700px 420px at 10% 0,#25224d 0,transparent 55%),var(--bg);color:var(--text);line-height:1.9}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 70px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font-weight:800;letter-spacing:.3px}.logo span{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-inline-start:18px}nav a:hover{color:var(--text)}
+.hero{padding:84px 0 54px}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 14px;color:var(--accent);font-size:14px;background:#0f1b2c}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.25;margin:20px 0 10px}
+.grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:19px;max-width:680px}
+.btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 22px;border-radius:12px;text-decoration:none;font-weight:700}
+.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#081018}
+.ghost{border:1px solid var(--line);color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:18px}
+.card{background:linear-gradient(180deg,#121b2c,#0e1522);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0}
+.tag{display:inline-block;font-size:12px;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:1px 10px;margin:12px 0 0 6px}
+h2{margin:54px 0 6px;font-size:28px}.sub{color:var(--muted);margin:0}
+footer{margin-top:70px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="logo">matin<span>.dev</span></div>
+    <div>
+      <a href="#projects">پروژه‌ها</a>
+      <a href="#about">درباره من</a>
+      <a href="https://github.com/matindakeeer">GitHub</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <span class="badge">در دسترس برای پروژه‌های جدید</span>
+    <h1>سلام، من <span class="grad">متین</span> هستم؛<br>ابزارهای وب می‌سازم.</h1>
+    <p class="lead">اینجا خونه آنلاین منه؛ جایی برای پروژه‌ها، آزمایش‌ها و چیزهایی که روی لبه شبکه و وب یاد می‌گیرم و می‌سازم.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">دیدن پروژه‌ها</a>
+      <a class="btn ghost" href="https://github.com/matindakeeer">پروفایل GitHub</a>
+    </div>
+  </section>
+
+  <h2 id="projects">پروژه‌ها</h2>
+  <p class="sub">چند نمونه از کارهایی که این روزها روشون کار می‌کنم.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>زیرساخت لبه شبکه</h3>
+      <p>راه‌اندازی و مدیریت دامنه، DNS و سرویس‌های سرورلس روی Cloudflare Workers؛ سریع، سبک و بدون سرور.</p>
+      <span class="tag">Cloudflare</span><span class="tag">Workers</span><span class="tag">DNS</span>
+    </article>
+    <article class="card">
+      <h3>ابزارهای تلگرام</h3>
+      <p>ساخت و استقرار ابزارهای کاربردی برای تلگرام با معماری سرورلس و تمرکز روی امنیت و حریم خصوصی.</p>
+      <span class="tag">Telegram</span><span class="tag">Serverless</span>
+    </article>
+    <article class="card">
+      <h3>بازی شطرنج دوبعدی</h3>
+      <p>یک شطرنج دونفره ساده در مرورگر با نمایش حرکت‌های قانونی، ارتقای سرباز و چرخش صفحه.</p>
+      <span class="tag">JavaScript</span><span class="tag">Web</span>
+    </article>
+  </div>
+
+  <h2 id="about">درباره من</h2>
+  <p class="sub">توسعه‌دهنده‌ای کنجکاو که دوست دارد ایده‌ها را سریع به محصول واقعی تبدیل کند؛ از دامنه و زیرساخت تا رابط کاربری. این صفحه قدم‌به‌قدم کامل‌تر می‌شود.</p>
+
+  <footer>
+    <span>© متین — ساخته‌شده با Cloudflare</span>
+    <a href="https://github.com/matindakeeer">github.com/matindakeeer</a>
+  </footer>
+</div>
+</body>
+</html>
